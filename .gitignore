@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+
+# Production Build Folders
+/build
+/dist
+
+# Environment variables.
+.env
+.env.local
+
+# VS Code
+.vscode
