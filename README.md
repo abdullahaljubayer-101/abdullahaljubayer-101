@@ -1,12 +1,12 @@
 # 👨‍💻 abdullahaljubayer.com
 
-![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Hosted_on-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-The source code of my personal portfolio website. 🚀 I'm **Abdullah Al Jubayer**, a CSE graduate and full-stack developer working with the **MERN and PERN stacks, Next.js and React Native**.
+The source code of my personal portfolio website. 🚀 I'm **Abdullah Al Jubayer**, a full-stack software engineer from Dhaka, Bangladesh.
 
 🌐 **Live:** [abdullahaljubayer.com](https://abdullahaljubayer.com)
 
@@ -14,27 +14,23 @@ The source code of my personal portfolio website. 🚀 I'm **Abdullah Al Jubayer
 
 ## ✨ What's on the site
 
-- 🦸 **Hero**: a quick intro and my photo
-- 🧑 **About**: who I am and how I like to build
-- 🧱 **Bento grid** of featured projects
-- 🛠️ **Tech stack** grouped into Frontend, Backend & DB, Mobile and Tools
-- 🕒 **Experience timeline**
-- 📍 **Location card** with my local time in Dhaka, Bangladesh 🇧🇩
-- ✉️ **Contact section** with one-click email copy
-- 📄 **Resume** download from the navbar
-- ✨ Smooth animations with **Framer Motion** and a cursor glow effect
-- 📱 Fully responsive
+- 👋 **Intro** with my photo and availability
+- 💼 **Experience**: the stores and teams I've worked with, with links to the live sites
+- 🛠️ **Projects**: RxSync, Life Pulse, Campus Crave, CompileX, NeoShell and 404 Funhouse
+- 🧰 **Skills**, 🎓 **Education**, 🏆 **Achievements** and **References**
+- ✉️ **Contact** with one-click email copy and my local time in Dhaka
+- 🔍 SEO basics: metadata, a generated social preview image, `sitemap.xml`, `robots.txt` and JSON-LD
+- 📱 Responsive, light and minimal
 
 ## 🛠️ Tech stack
 
 | Area | Tools |
 | ---- | ----- |
-| Framework | React 18 + Vite |
+| Framework | Next.js 16 (App Router, Cache Components) |
 | Language | TypeScript |
-| Styling | Tailwind CSS, shadcn/ui (Radix UI) |
-| Animation | Framer Motion |
-| Icons | Lucide React + custom SVG icons |
-| Testing | Vitest, Testing Library |
+| Styling | Tailwind CSS 4, Geist font |
+| Icons | Lucide |
+| Hosting | Vercel |
 
 ## 🚀 Run it locally
 
@@ -45,28 +41,30 @@ npm install
 npm run dev
 ```
 
+Then open [http://localhost:3000](http://localhost:3000).
+
 ### Scripts
 
 | Command | What it does |
 | ------- | ------------ |
 | `npm run dev` | Start the dev server |
 | `npm run build` | Build for production |
-| `npm run preview` | Preview the production build |
+| `npm start` | Run the production build |
 | `npm run lint` | Lint the code |
-| `npm test` | Run tests with Vitest |
 
 ## 📁 Project structure
 
 ```text
 src/
-├── components/   # Hero, About, BentoGrid, TechStack, Timeline, Contact, Footer...
-├── hooks/        # useMobile, useToast
-├── lib/          # Utilities
-├── pages/        # Index and 404
-└── test/         # Vitest setup
+├── app/          # layout, page, 404, icons, OG image, sitemap, robots
+├── components/   # header, hero, page sections, footer
+└── data/
+    └── profile.ts   # all the site content in one place
 public/
-└── resume.pdf
+└── images/       # my photo
 ```
+
+All the text on the site comes from `src/data/profile.ts`, so updating my experience or projects never means touching the components.
 
 ---
 
