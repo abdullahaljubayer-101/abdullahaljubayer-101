@@ -1,27 +1,27 @@
 // All site content lives here, so updating the portfolio never means touching components.
-// Source: my Master CV (V4).
+// Source: my remote CV (Dec 2026).
 
 export const site = {
   url: "https://abdullahaljubayer.com",
   name: "Abdullah Al Jubayer",
-  title: "Software Engineer | Full-Stack Developer",
+  title: "Full-Stack Software Engineer | Next.js, Node.js, Python | AI-first",
   description:
-    "Abdullah Al Jubayer is a full-stack software engineer in Dhaka, Bangladesh, building production web and mobile apps with TypeScript, React, Next.js, Node.js, Java and PHP/Laravel.",
+    "Abdullah Al Jubayer is an AI-first full-stack software engineer (TypeScript, Next.js, Node.js, Python) and the builder of DakghorOS. Open to remote roles in any time zone.",
 };
 
 export const profile = {
   name: "Abdullah Al Jubayer",
-  role: "Software Engineer",
-  tagline: "Full-Stack Developer",
+  role: "Full-Stack Software Engineer",
+  tagline: "AI-first",
   location: "Dhaka, Bangladesh",
   timeZone: "Asia/Dhaka",
-  available: "Available to join immediately",
+  available: "Available now · Remote, any time zone",
   email: "imjubayer08@gmail.com",
   phone: { display: "+880 1833 515098", href: "tel:+8801833515098" },
   summary: [
-    "Full-stack software engineer with 2 years of part-time, full-time, internship and freelance experience building and running production systems in TypeScript/JavaScript, Java, PHP/Laravel and Node.js.",
-    "I've built and run the software behind two live online stores (8,000+ and 2,000+ orders), two paid institutional management systems, and an AI prescription-scanning app built on the OpenAI API. I use AI coding tools (Claude Code, Cursor, Codex) every day.",
-    "I'm a CSE graduate from United International University. There I led 12–15 group projects with teams of 4–6, coordinating tasks, faculty communication and presentations.",
+    "Full-stack engineer with 2 years of building and running production software for real businesses, in TypeScript (Next.js, Node.js) and Python.",
+    "I built DakghorOS, an order-operations SaaS for Shopify sellers that an e-commerce brand runs its daily orders on, and I built and maintained two online stores with 10,000+ orders. I ship fast with AI coding agents (Claude Code, Cursor, Codex) and review every line they write.",
+    "I'm a CSE graduate from United International University (CGPA 3.42). There I led 12–15 group projects with teams of 4–6, coordinating tasks, faculty communication and presentations.",
   ],
 };
 
@@ -45,35 +45,25 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    period: "Oct 2024 – Present",
-    company: "Lumpy Bumpy",
-    url: "https://lumpybumpy.shop/",
-    role: "Full-Stack Software Engineer",
-    type: "Part-time",
+    period: "Oct 2024 – Nov 2026",
+    company: "Lumpy Bumpy, Quill & Co. and two educational institutions",
+    role: "Freelance Full-Stack Engineer",
+    type: "E-commerce and internal tools, remote",
     points: [
-      "Ran the store on WordPress WooCommerce for 2 years; now on Shopify with custom Shopify Liquid frontend code.",
-      "Built the internal software behind 8,000+ orders and BDT 7M in sales.",
-      "Built courier API integrations, webhooks and invoice automation; manage hosting, marketing and inventory.",
-    ],
-  },
-  {
-    period: "Feb 2026 – Present",
-    company: "Quill & Co.",
-    url: "https://quillandco.store/",
-    role: "Full-Stack Software Engineer",
-    type: "Part-time",
-    points: [
-      "Built internal software and a Shopify store (2,000+ orders, BDT 1M) with custom Liquid themes and API integrations.",
+      "Moved Lumpy Bumpy from WordPress/WooCommerce to Shopify with custom Liquid frontend code, and built Quill & Co.'s Shopify store; the two stores have taken 10,000+ orders and BDT 8M+ in sales.",
+      "Built courier API integrations, webhooks and invoice automation, then replaced the manual order workflow with DakghorOS.",
+      "Ran hosting, security, Meta and TikTok ads, and finance and stock-management sheet pipelines for both stores.",
+      "Delivered two paid PHP, JavaScript and MySQL management systems (admissions, records, results, notices) for two educational institutions, each used by about 100 staff.",
     ],
   },
   {
     period: "Apr 2026 – Sep 2026",
     company: "Meraki Enterprise Limited",
     url: "https://merakilifestylebd.shop/",
-    role: "Web Developer",
+    role: "Full-Stack Web Developer",
     type: "Full-time",
     points: [
-      "Maintained the web app (frontend and backend); ran operations, Excel reporting, Meta ads, SEO and PR.",
+      "Maintained and debugged the production web app (frontend and backend); owned site operations, SEO and Meta ads.",
     ],
   },
   {
@@ -83,16 +73,7 @@ export const experience: Experience[] = [
     role: "Web Developer Intern",
     type: "Full-time",
     points: [
-      "Worked on the website and backend for a planned online doctor appointment booking feature.",
-    ],
-  },
-  {
-    period: "Oct 2025 – Dec 2025",
-    company: "Two educational institutions (BNDUGDM and KAMFDM)",
-    role: "Freelance Web Developer",
-    type: "Freelance",
-    points: [
-      "Delivered two paid PHP/JavaScript/MySQL systems (admissions, records, results, notices), each used by about 100 staff.",
+      "Built website frontend and backend parts of an online doctor-appointment request feature.",
     ],
   },
 ];
@@ -107,6 +88,16 @@ export type Project = {
 const gh = (repo: string) => `https://github.com/abdullahaljubayer-101/${repo}`;
 
 export const projects: Project[] = [
+  {
+    name: "DakghorOS",
+    summary:
+      "My order-operations SaaS for Shopify sellers, in daily use at Lumpy Bumpy (500+ orders, 27 courier payouts reconciled). It imports Shopify orders, books courier parcels, syncs delivery status back to Shopify and prints invoices over Web Bluetooth.",
+    stack: ["Next.js", "TypeScript", "Supabase", "Shopify GraphQL API"],
+    links: [
+      { label: "Live", href: "https://dakghor-os.abdullahaljubayer.com" },
+      { label: "Code", href: gh("dakghor-os") },
+    ],
+  },
   {
     name: "RxSync",
     summary:
@@ -187,7 +178,7 @@ export const education = [
     period: "2021 – 2026",
     school: "United International University, Dhaka",
     degree: "BSc in Computer Science and Engineering",
-    detail: "CGPA 3.41 / 4.00",
+    detail: "CGPA 3.42 / 4.00",
     note: "Final year design project: CollabMind, an LLM-based approach for connecting researchers with similar interests.",
   },
   {
