@@ -37,14 +37,15 @@ export function Hero() {
             <Mail aria-hidden className="size-4" />
             Get in touch
           </a>
-          {/* Resume download is turned off until the final CV PDF is ready. */}
-          <button
-            type="button"
+          <a
+            href="/cv/abdullah-al-jubayer-cv.pdf"
+            target="_blank"
+            rel="noopener"
             className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-4 py-2.5 text-sm font-medium text-ink transition-colors hover:border-ink/25"
           >
             <FileText aria-hidden className="size-4" />
             Resume
-          </button>
+          </a>
           <div className="ml-1 flex items-center gap-4 text-sm text-ink-soft">
             {primarySocials.map((s) => (
               <ExternalLink key={s.label} href={s.href} className="link">
