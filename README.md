@@ -1,31 +1,32 @@
 # Hi, I'm Abdullah Al Jubayer 👋
 
-**Software Engineer · Full-Stack Developer** from Dhaka, Bangladesh 🇧🇩
+**Full-Stack Software Engineer · Next.js, Node.js, Python · AI-first** from Dhaka, Bangladesh 🇧🇩
 
-![Available to join immediately](https://img.shields.io/badge/Available_to_join-immediately-2f5d50?style=flat-square)
+![Available now](https://img.shields.io/badge/Available-now-2f5d50?style=flat-square) ![Open to remote roles](https://img.shields.io/badge/Open_to-remote_roles,_any_time_zone-2f5d50?style=flat-square)
 
-🌐 **Portfolio:** [abdullahaljubayer.com](https://abdullahaljubayer.com)
+🌐 **Portfolio:** [abdullahaljubayer.com](https://abdullahaljubayer.com) · 📄 **CV:** [download PDF](https://abdullahaljubayer.com/cv/abdullah-al-jubayer-cv.pdf)
 
 ---
 
 ## 🙋 About me
 
-- 💼 I have 2 years of part-time, full-time, internship and freelance experience building and running production systems in TypeScript/JavaScript, Java, PHP/Laravel and Node.js.
-- 🛒 I've built and run the software behind two live online stores, with 8,000+ and 2,000+ orders.
+- 💼 Full-stack engineer with 2 years of building and running production software for real businesses, in TypeScript (Next.js, Node.js) and Python.
+- 🚚 I built [DakghorOS](https://github.com/abdullahaljubayer-101/dakghor-os), an order-operations SaaS for Shopify sellers. An e-commerce brand runs its daily orders on it.
+- 🛒 I built and maintained two online stores that have taken 10,000+ orders.
 - 🏫 I've delivered two paid management systems for educational institutions, each used by about 100 staff.
-- 🤖 I built RxSync, an AI prescription-scanning app on the OpenAI API.
-- 🎓 I'm a CSE graduate from United International University.
-- ⚡ I use AI coding tools (Claude Code, Cursor, Codex) every day.
+- 🎓 I'm a CSE graduate from United International University (CGPA 3.42).
+- ⚡ I ship fast with AI coding agents (Claude Code, Cursor, Codex) and review every line they write.
 
 ## 💼 Right now
 
-- **Full-Stack Software Engineer** at [Lumpy Bumpy](https://lumpybumpy.shop/) (part-time)
-- **Full-Stack Software Engineer** at [Quill & Co.](https://quillandco.store/) (part-time)
+- 🔎 Looking for a **remote full-stack role**. I can start now and work in any time zone.
+- 🚚 Building **DakghorOS** ([live](https://dakghor-os.abdullahaljubayer.com)).
 
 ## 🛠️ Featured projects
 
 | Project | What it is | Built with |
 | ------- | ---------- | ---------- |
+| 🚚 [DakghorOS](https://github.com/abdullahaljubayer-101/dakghor-os) | Order desk for Shopify sellers: orders, courier booking, delivery sync, invoice printing ([live](https://dakghor-os.abdullahaljubayer.com)) | Next.js, TypeScript, Supabase, Shopify API |
 | 💊 [RxSync](https://github.com/abdullahaljubayer-101/rxsync-medical-assistant) | Snap a prescription, get a medicine schedule with reminders | React Native, Expo, OpenAI API |
 | 📅 [Life Pulse](https://github.com/abdullahaljubayer-101/life-pulse-productivity-app) | Productivity and team-collaboration app ([API](https://github.com/abdullahaljubayer-101/life-pulse-api)) | React Native, Node.js, Express, MySQL |
 | 🍔 [Campus Crave](https://github.com/abdullahaljubayer-101/campus-crave-food-ordering-app) | Campus food ordering for UIU ([API](https://github.com/abdullahaljubayer-101/campus-crave-api)) | React, Express, MySQL |
