@@ -10,7 +10,7 @@
 
 ## 🙋 About me
 
-- 💼 Full-stack engineer with 2 years of building and running production software for real businesses, in TypeScript (Next.js, Node.js) and Python.
+- 💼 Full-stack software engineer with 2 years of building and running production software for real businesses, in TypeScript (Next.js, Node.js) and Python.
 - 🚚 I built [DakghorOS](https://github.com/abdullahaljubayer-101/dakghor-os), an order-operations SaaS for Shopify sellers. An e-commerce brand runs its daily orders on it.
 - 🛒 I built and maintained two online stores that have taken 10,000+ orders.
 - 🏫 I've delivered two paid management systems for educational institutions, each used by about 100 staff.

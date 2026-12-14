@@ -19,7 +19,7 @@ export const profile = {
   email: "imjubayer08@gmail.com",
   phone: { display: "+880 1833 515098", href: "tel:+8801833515098" },
   summary: [
-    "Full-stack engineer with 2 years of building and running production software for real businesses, in TypeScript (Next.js, Node.js) and Python.",
+    "Full-stack software engineer with 2 years of building and running production software for real businesses, in TypeScript (Next.js, Node.js) and Python.",
     "I built DakghorOS, an order-operations SaaS for Shopify sellers that an e-commerce brand runs its daily orders on, and I built and maintained two online stores with 10,000+ orders. I ship fast with AI coding agents (Claude Code, Cursor, Codex) and review every line they write.",
     "I'm a CSE graduate from United International University (CGPA 3.42). There I led 12–15 group projects with teams of 4–6, coordinating tasks, faculty communication and presentations.",
   ],
@@ -47,7 +47,7 @@ export const experience: Experience[] = [
   {
     period: "Oct 2024 – Nov 2026",
     company: "Lumpy Bumpy, Quill & Co. and two educational institutions",
-    role: "Freelance Full-Stack Engineer",
+    role: "Freelance Full-Stack Software Engineer",
     type: "E-commerce and internal tools, remote",
     points: [
       "Moved Lumpy Bumpy from WordPress/WooCommerce to Shopify with custom Liquid frontend code, and built Quill & Co.'s Shopify store; the two stores have taken 10,000+ orders and BDT 8M+ in sales.",
