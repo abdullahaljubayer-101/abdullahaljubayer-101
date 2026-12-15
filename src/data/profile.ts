@@ -63,7 +63,8 @@ export const experience: Experience[] = [
     role: "Full-Stack Web Developer",
     type: "Full-time",
     points: [
-      "Maintained and debugged the production web app (frontend and backend); owned site operations, SEO and Meta ads.",
+      "Fixed the brand's WordPress/WooCommerce store end to end: repaired the theme and frontend with custom HTML, CSS and PHP, and fixed the WooCommerce backend.",
+      "Ran Meta ads on the fixed site, driving 10,000+ BDT in sales per day; owned site operations and SEO.",
     ],
   },
   {
@@ -73,7 +74,8 @@ export const experience: Experience[] = [
     role: "Web Developer Intern",
     type: "Full-time",
     points: [
-      "Built website frontend and backend parts of an online doctor-appointment request feature.",
+      "Built the frontend of an online doctor-appointment booking feature that lets patients book a doctor from the hospital website (Python Django, Oracle).",
+      "Contributed backend work under a senior developer, who handled the production deployment.",
     ],
   },
 ];
