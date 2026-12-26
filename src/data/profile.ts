@@ -120,11 +120,11 @@ export const projects: Project[] = [
   {
     name: "Campus Crave",
     summary:
-      "Led a campus food-ordering platform for UIU and designed its complete MySQL data layer.",
-    stack: ["React", "Express", "MySQL"],
+      "Led a three-person team on a campus food-ordering platform for UIU, with live orders, pay later, chat, and separate dashboards for vendors and admins.",
+    stack: ["Next.js", "TypeScript", "Supabase"],
     links: [
-      { label: "App", href: gh("campus-crave-food-ordering-app") },
-      { label: "API", href: gh("campus-crave-api") },
+      { label: "Live", href: "https://campus-crave-uiu.vercel.app" },
+      { label: "Code", href: gh("campus-crave-food-ordering-app") },
     ],
   },
   {

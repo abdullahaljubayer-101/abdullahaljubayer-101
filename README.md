@@ -29,7 +29,7 @@
 | 🚚 [DakghorOS](https://github.com/abdullahaljubayer-101/dakghor-os) | Order desk for Shopify sellers: orders, courier booking, delivery sync, invoice printing ([live](https://dakghor-os.abdullahaljubayer.com)) | Next.js, TypeScript, Supabase, Shopify API |
 | 💊 [RxSync](https://github.com/abdullahaljubayer-101/rxsync-medical-assistant) | Snap a prescription, get a medicine schedule with reminders | React Native, Expo, OpenAI API |
 | 📅 [Life Pulse](https://github.com/abdullahaljubayer-101/life-pulse-productivity-app) | Productivity and team-collaboration app ([API](https://github.com/abdullahaljubayer-101/life-pulse-api)) | React Native, Node.js, Express, MySQL |
-| 🍔 [Campus Crave](https://github.com/abdullahaljubayer-101/campus-crave-food-ordering-app) | Campus food ordering for UIU ([API](https://github.com/abdullahaljubayer-101/campus-crave-api)) | React, Express, MySQL |
+| 🍔 [Campus Crave](https://github.com/abdullahaljubayer-101/campus-crave-food-ordering-app) | Campus food ordering for UIU ([live](https://campus-crave-uiu.vercel.app)) | Next.js, TypeScript, Supabase |
 | 🏆 [CompileX](https://github.com/abdullahaljubayer-101/compilex-coding-platform) | Competitive programming and job platform | TypeScript, React, Tailwind CSS |
 | 💻 [NeoShell](https://github.com/abdullahaljubayer-101/neoshell-terminal-simulator) | Practice CMD, Zsh and Bash on a virtual file system | Java, Swing, Maven |
 | 🧪 [404 Funhouse](https://github.com/abdullahaljubayer-101/404-funhouse-api-tester) | API tester that runs in the browser ([live](https://abdullahaljubayer-101.github.io/404-funhouse-api-tester/)) | JavaScript, HTML, Tailwind CSS |
